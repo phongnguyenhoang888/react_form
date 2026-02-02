@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SBAY - Bán Tài Khoản Game</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+      <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+  </head>
+  <body class="bg-gray-100 min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="bg-white shadow">
+      <div
+        class="container mx-auto flex items-center justify-between py-4 px-6"
+      >
+        <!-- Logo bên trái cố định -->
+        <div
+          class="text-2xl font-bold text-indigo-600 cursor-pointer flex-shrink-0"
+        >
+          SBAY GameAcc
+        </div>
+
+        <!-- Phần giữa căn giữa toàn header -->
+        <div
+          class="flex-1 flex justify-center items-center space-x-8 max-w-4xl"
+        >
+        
+          <!-- Menu nằm bên trái trong phần giữa -->
+          <nav class="bg-white shadow-md">
+  <div class="max-w-7xl mx-auto px-4">
+    
+   
+    <ul class="flex space-x-8 py-4">
+         <li class="relative group">
+        <a href="index.html" class="text-blue-700 font-semibold">HOME</a>        <!-- Submenu cấp 2 -->
+        
+      <li class="relative group">
+        <a href="#" class="text-blue-700 font-semibold">Game</a>
+        <!-- Submenu cấp 2 -->
+        <ul class="absolute left-0 mt-2 w-40 bg-white  rounded shadow-lg opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-opacity ">
+          <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">Liên Quân</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">Liên Minh Huyền Thoại</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">PUBG</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">Free Fire</a></li>
+        </ul>
+      </li>
+
+      <li class="relative group">
+        <a href="#" class="text-blue-700 font-semibold">Loại tài khoản</a>
+        <ul class="absolute left-0 mt-2 w-40 bg-white border rounded shadow-lg opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-opacity duration-200">
+          <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">Rank Cao</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">Skin VIP</a></li>
+          <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">Mới tạo</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#" class="text-blue-700 font-semibold">Khuyến mãi</a></li>
+      <li><a href="#" class="text-blue-700 font-semibold">Liên hệ</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+          <!-- Thanh tìm kiếm nằm bên phải trong phần giữa -->
+          <div class="flex-shrink-0 w-72">
+            <input
+              type="text"
+              placeholder="Tìm tài khoản game..."
+              class="w-full rounded-md border border-gray-300 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            />
+          </div>
+        </div>
+
+        <!-- Nút đăng nhập + giỏ hàng bên phải -->
+        <div class="flex items-center space-x-4 flex-shrink-0">
+          <button class="text-indigo-600 font-semibold hover:underline">
+            Đăng nhập
+          </button>
+           <button
+          class="bg-indigo-600 text-white px-5 py-2 rounded shadow hover:bg-indigo-700 transition flex items-center gap-2">
+          <i class="fas fa-shopping-cart"></i> Giỏ hàng
+        </button>
+        </div>
+      </div>
+    </header>
+
+
+    <!-- // ho tro  -->
+ <section class="max-w-4xl mx-auto p-6 bg-white rounded shadow mt-10 mb-20">
+  <h1 class="text-3xl font-bold text-blue-700 mb-4">Trung tâm hỗ trợ khách hàng</h1>
+  <p class="mb-8 text-gray-700">
+    Chúng tôi luôn sẵn sàng hỗ trợ bạn. Vui lòng xem phần hỏi đáp hoặc liên hệ trực tiếp với chúng tôi qua form dưới đây.
+  </p>
+
+  <!-- FAQ Accordion -->
+  <div class="mb-12">
+    <h2 class="text-2xl font-semibold mb-4">Câu hỏi thường gặp</h2>
+    <div class="space-y-4">
+      <details class="border rounded p-4">
+        <summary class="font-medium cursor-pointer">Làm sao để mua acc trên website?</summary>
+        <p class="mt-2 text-gray-600">Bạn chỉ cần chọn acc yêu thích, bấm "Mua ngay", điền thông tin và thanh toán theo hướng dẫn.</p>
+      </details>
+      <details class="border rounded p-4">
+        <summary class="font-medium cursor-pointer">Sau khi mua acc, khi nào nhận được tài khoản?</summary>
+        <p class="mt-2 text-gray-600">Chúng tôi sẽ gửi tài khoản cho bạn ngay sau khi thanh toán thành công qua email hoặc tin nhắn Zalo.</p>
+      </details>
+      <details class="border rounded p-4">
+        <summary class="font-medium cursor-pointer">Nếu acc bị khóa hoặc lỗi thì làm sao?</summary>
+        <p class="mt-2 text-gray-600">Vui lòng liên hệ trực tiếp qua form dưới hoặc hotline để được hỗ trợ đổi trả hoặc xử lý kịp thời.</p>
+      </details>
+    </div>
+  </div>
+
+  <!-- Form liên hệ -->
+  <div>
+    <h2 class="text-2xl font-semibold mb-4">Liên hệ hỗ trợ trực tiếp</h2>
+    <form class="space-y-6" action="/send-support" method="POST">
+      <div>
+        <label for="name" class="block mb-1 font-medium">Họ và tên</label>
+        <input type="text" id="name" name="name" required
+          class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div>
+        <label for="email" class="block mb-1 font-medium">Email</label>
+        <input type="email" id="email" name="email" required
+          class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div>
+        <label for="phone" class="block mb-1 font-medium">Số điện thoại</label>
+        <input type="tel" id="phone" name="phone"
+          class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      </div>
+      <div>
+        <label for="message" class="block mb-1 font-medium">Nội dung hỗ trợ</label>
+        <textarea id="message" name="message" rows="4" required
+          class="w-full border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+      </div>
+      <button type="submit" class="bg-blue-700 text-white px-6 py-2 rounded hover:bg-blue-800 transition">Gửi yêu cầu</button>
+    </form>
+  </div>
+
+  <!-- Thông tin liên hệ -->
+  <div class="mt-12 text-gray-600 text-center text-sm">
+    <p>Hotline: <a href="tel:0815340488" class="text-blue-700 hover:underline">0815 340 488</a></p>
+    <p>Email: <a href="mailto:support@sbay.vn" class="text-blue-700 hover:underline">support@sbay.vn</a></p>
+    <p>Giờ làm việc: 8:00 - 18:00 (Thứ 2 - Thứ 7)</p>
+  </div>
+</section>
+
+  
+    
+
+
+<!-- blog / hướng dẫn -->
+
+<section class="bg-white py-10">
+  <div class="container mx-auto max-w-6xl px-6">
+    <h2 class="text-3xl font-bold mb-8 text-gray-800 text-center">Tin tức & Hướng dẫn</h2>
+
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Card bài viết mẫu -->
+      <article class="rounded-lg shadow hover:shadow-lg transition overflow-hidden bg-gray-50">
+        <img
+          src="https://via.placeholder.com/400x220?text=Hướng+dẫn+chọn+tài+khoản"
+          alt="Hướng dẫn chọn tài khoản"
+          class="w-full object-cover h-48"
+        />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-indigo-700 mb-2 hover:underline cursor-pointer">
+            <a href="#">Hướng dẫn chọn tài khoản game phù hợp cho người mới</a>
+          </h3>
+          <p class="text-gray-700 text-sm mb-3">Bạn mới chơi game và chưa biết nên chọn tài khoản nào? Bài viết sẽ giúp bạn...</p>
+          <time datetime="2025-05-27" class="text-gray-500 text-xs">Ngày đăng: 27/05/2025</time>
+        </div>
+      </article>
+
+      <article class="rounded-lg shadow hover:shadow-lg transition overflow-hidden bg-gray-50">
+        <img
+          src="https://via.placeholder.com/400x220?text=Tips+leo+rank"
+          alt="Tips leo rank"
+          class="w-full object-cover h-48"
+        />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-indigo-700 mb-2 hover:underline cursor-pointer">
+            <a href="#">10 tips leo rank nhanh trong Liên Minh Huyền Thoại</a>
+          </h3>
+          <p class="text-gray-700 text-sm mb-3">Tăng hạng nhanh chóng với những bí quyết được chia sẻ từ cao thủ...</p>
+          <time datetime="2025-05-20" class="text-gray-500 text-xs">Ngày đăng: 20/05/2025</time>
+        </div>
+      </article>
+
+      <article class="rounded-lg shadow hover:shadow-lg transition overflow-hidden bg-gray-50">
+        <img
+          src="https://via.placeholder.com/400x220?text=Bảo+mật+tài+khoản"
+          alt="Bảo mật tài khoản"
+          class="w-full object-cover h-48"
+        />
+        <div class="p-4">
+          <h3 class="text-xl font-semibold text-indigo-700 mb-2 hover:underline cursor-pointer">
+            <a href="#">Cách bảo mật tài khoản khi mua bán trực tuyến</a>
+          </h3>
+          <p class="text-gray-700 text-sm mb-3">Đảm bảo an toàn tuyệt đối cho tài khoản của bạn với những bước cơ bản...</p>
+          <time datetime="2025-05-18" class="text-gray-500 text-xs">Ngày đăng: 18/05/2025</time>
+        </div>
+      </article>
+    </div>
+
+    <!-- Nút xem thêm -->
+    <div class="text-center mt-10">
+      <button
+        class="bg-indigo-600 text-white px-6 py-3 rounded hover:bg-indigo-700 transition font-semibold"
+      >
+        Xem thêm bài viết
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- đăng ký nhận tin tứctức -->
+ <section class="bg-indigo-700 py-12">
+  <div class="container mx-auto max-w-3xl px-6 text-center text-white">
+    <h2 class="text-3xl font-bold mb-4">Đăng ký nhận tin ưu đãi từ SBAY</h2>
+    <p class="mb-8">Nhập email của bạn để không bỏ lỡ các chương trình khuyến mãi hấp dẫn.</p>
+
+    <form id="newsletter-form" class="flex flex-col sm:flex-row justify-center gap-4">
+      <input
+        type="email"
+        placeholder="Nhập email của bạn"
+        required
+        class="px-4 py-3 rounded text-gray-800 focus:outline-none"
+      />
+      <button
+        type="submit"
+        class="bg-yellow-400 text-indigo-900 font-semibold px-6 py-3 rounded hover:bg-yellow-500 transition"
+      >
+        Đăng ký
+      </button>
+    </form>
+
+    <p id="newsletter-message" class="mt-4"></p>
+  </div>
+</section>
+
+
+ <!-- gg map -->
+ <section class="container mx-auto max-w-5xl px-6 py-10">
+  <h2 class="text-3xl font-bold mb-6 text-gray-800 text-center">Vị trí văn phòng SBAY Việt Nam</h2>
+  
+  <div class="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden shadow-lg">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d227.95928858686992!2d108.08028308996094!3d15.898033985675623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1svi!2s!4v1748395771895!5m2!1svi!2s" 
+    width="1000" 
+    height="450" 
+    style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<!-- đối táctác -->
+<section class="bg-white py-12 border-t border-gray-200">
+  <div class="container mx-auto max-w-6xl px-6 text-center">
+    <h2 class="text-3xl font-bold mb-8 text-gray-800">Đối tác & Chính sách bảo mật</h2>
+
+    <div class="flex flex-wrap justify-center gap-10 mb-10">
+      <!-- Logo đối tác ví dụ -->
+      <img src="/Fe/image/doitac/rr.jpg" alt="Đối tác 1" class="h-14 object-contain" />
+      <img src="/Fe/image/doitac/audi.jpg" alt="Đối tác 2" class="h-14 object-contain" />
+      <img src="/Fe/image/doitac/mec.png" alt="Đối tác 3" class="h-14 object-contain" />
+      <img src="/Fe/image/doitac/fpt.png" alt="Đối tác 4" class="h-14 object-contain" />
+    </div>
+
+    <div class="max-w-3xl mx-auto text-gray-700 leading-relaxed">
+      <p><strong>Chính sách bảo mật:</strong> GAME cam kết bảo vệ thông tin khách hàng theo quy định pháp luật và tiêu chuẩn quốc tế.</p>
+      <p class="mt-2"><strong>Chứng nhận:</strong> Được cấp phép hoạt động và giám sát bởi các tổ chức uy tín trong ngành thương mại điện tử và công nghệ thông tin.</p>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- liên hệ -->
+ <!-- Liên hệ nhanh cố định góc phải dưới -->
+<div class="fixed bottom-6 right-6 flex flex-col items-end space-y-4 z-50">
+
+  <!-- Nút chat Zalo (ví dụ) -->
+  <a href="https://zalo.me/0815340488" target="_blank" class="flex items-center space-x-3 bg-green-600 text-white px-4 py-3 rounded-full shadow-lg hover:bg-green-700 transition">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Zalo_Icon.svg" alt="Zalo" class="w-6 h-6" />
+    <span class="font-semibold">Chat Zalo</span>
+  </a>
+
+  <!-- Hotline -->
+  <a href="tel:0815340488" class="flex items-center space-x-3 bg-red-600 text-white px-4 py-3 rounded-full shadow-lg hover:bg-red-700 transition">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h2l3.5 7-4 4v3h9v-3l-4-4 3.5-7H19M15 5l-3 3m0 0l3 3m-3-3h6" />
+    </svg>
+    <span class="font-semibold">Hotline: 0815 340 488</span>
+  </a>
+
+</div>
+
+<script>
+  const newsletterForm = document.getElementById('newsletter-form');
+  const newsletterMessage = document.getElementById('newsletter-message');
+
+  newsletterForm.addEventListener('submit', e => {
+    e.preventDefault();
+    // Demo: Hiển thị thông báo thành công
+    newsletterMessage.textContent = 'Cảm ơn bạn đã đăng ký nhận tin!';
+    newsletterMessage.className = 'text-yellow-300 font-semibold';
+    newsletterForm.reset();
+  });
+</script>
+
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 pt-10 pb-6">
+      <div class="container mx-auto px-6 max-w-6xl">
+        <div class="flex flex-col md:flex-row md:justify-between md:space-x-12">
+          <!-- Thông tin liên hệ -->
+          <div class="mb-8 md:mb-0 md:w-1/3">
+            <h3 class="text-white text-xl font-semibold mb-4">
+              Liên hệ SBAY Việt Nam
+            </h3>
+            <p>
+              🏢 Địa chỉ: Thôn Nghĩa Tây, Xã Đại Nghĩa, Huyện Đại Lộc, Tỉnh
+              Quảng Nam
+            </p>
+            <p>
+              📞 Hotline:
+              <a href="tel:0815340488" class="text-indigo-400 hover:underline"
+                >0399265172</a
+              >
+            </p>
+            <p>
+              ✉️ Email:
+              <a
+                href="mailto:support@sbay.vn"
+                class="text-indigo-400 hover:underline"
+                >phoongnguyenhoang@gmail.com</a
+              >
+            </p>
+            <p class="mt-4 text-sm text-gray-500">
+              Giờ làm việc: 8:00 - 23:00 (T2 - T7)
+            </p>
+          </div>
+
+          <!-- Liên kết nhanh -->
+          <div class="mb-8 md:mb-0 md:w-1/3">
+            <h3 class="text-white text-xl font-semibold mb-4">
+              Liên kết nhanh
+            </h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="hover:text-indigo-400">Chính sách đổi trả</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-indigo-400">Hướng dẫn mua hàng</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-indigo-400"
+                  >Câu hỏi thường gặp (FAQ)</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-indigo-400">Điều khoản sử dụng</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-indigo-400">Chính sách bảo mật</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Mạng xã hội -->
+          <div class="md:w-1/3">
+            <h3 class="text-white text-xl font-semibold mb-4">
+              Kết nối với chúng tôi
+            </h3>
+            <div class="flex space-x-4">
+              <a
+                href="https://facebook.com/sbay"
+                target="_blank"
+                class="hover:text-indigo-400"
+                aria-label="Facebook"
+              >
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M22 12a10 10 0 1 0-11.5 9.8v-6.9h-2.6v-2.9h2.6v-2.2c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.3.2 2.3.2v2.5h-1.2c-1.2 0-1.6.7-1.6 1.4v1.9h2.8l-.4 2.9h-2.4v6.9A10 10 0 0 0 22 12"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://zalo.me/sbay"
+                target="_blank"
+                class="hover:text-indigo-400"
+                aria-label="Zalo"
+              >
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C6.5 2 2 6.4 2 12c0 3.5 1.9 6.6 4.7 8.3-.1-.5-.3-1.3-.1-1.8.2-.6 1.3-4 1.3-4s-.3-.7-.3-1.7c0-1.6.9-2.8 2-2.8.9 0 1.3.7 1.3 1.5 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.8 1.6 1.8 2 0 3.5-2.1 3.5-5 0-2.6-1.9-4.4-4.7-4.4-3.2 0-5.2 2.4-5.2 4.9 0 1 .4 1.9 1 2.5.1.1.1.3.1.4 0 .1-.1.4-.2.5-.1.1-.5.1-.8 0-2.8-1.3-4.2-5-4.2-8.1C4.7 6 8.2 2 12 2z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://youtube.com/sbay"
+                target="_blank"
+                class="hover:text-indigo-400"
+                aria-label="YouTube"
+              >
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M23.5 6.2a2.8 2.8 0 0 0-2-2c-1.7-.5-8.5-.5-8.5-.5s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2A29.7 29.7 0 0 0 2 12a29.7 29.7 0 0 0 .5 5.8 2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2A29.7 29.7 0 0 0 24 12a29.7 29.7 0 0 0-.5-5.8zM10 16.5v-9l6 4.5-6 4.5z"
+                  />
+                </svg>
+              </a>
+              <!-- Thêm icon mạng xã hội khác nếu cần -->
+            </div>
+            <p class="mt-4 text-sm text-gray-500">
+              Theo dõi SBAY để cập nhật ưu đãi & tin tức mới nhất.
+            </p>
+          </div>
+        </div>
+
+        <hr class="my-6 border-gray-700" />
+
+        <div class="text-center text-gray-500 text-sm">
+          © 2025 ACC Việt Nam. Bảo lưu mọi quyền.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

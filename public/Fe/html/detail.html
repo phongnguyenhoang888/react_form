@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SBAY - Bán Tài Khoản Game</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="bg-white shadow">
+      <div
+        class="container mx-auto flex items-center justify-between py-4 px-6"
+      >
+        <!-- Logo bên trái cố định -->
+        <div
+          class="text-2xl font-bold text-indigo-600 cursor-pointer flex-shrink-0"
+        >
+          SBAY GameAcc
+        </div>
+
+        <!-- Phần giữa căn giữa toàn header -->
+        <div
+          class="flex-1 flex justify-center items-center space-x-8 max-w-4xl"
+        >
+          <!-- Menu nằm bên trái trong phần giữa -->
+          <nav class="flex space-x-6 text-gray-700 font-semibold">
+            <a href="index.html" class="hover:text-indigo-600">HOME</a>
+            <a href="#" class="hover:text-indigo-600">Tài khoản VIP</a>
+            <a href="#" class="hover:text-indigo-600">Khuyến mãi</a>
+            <a href="#" class="hover:text-indigo-600">Hỗ trợ</a>
+          </nav>
+
+          <!-- Thanh tìm kiếm nằm bên phải trong phần giữa -->
+          <div class="flex-shrink-0 w-72">
+            <input
+              type="text"
+              placeholder="Tìm tài khoản game..."
+              class="w-full rounded-md border border-gray-300 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            />
+          </div>
+        </div>
+
+        <!-- Nút đăng nhập + giỏ hàng bên phải -->
+        <div class="flex items-center space-x-4 flex-shrink-0">
+          <button class="text-indigo-600 font-semibold hover:underline">
+            Đăng nhập
+          </button>
+          <button
+            class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700"
+          >
+            Giỏ hàng
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="container mx-auto px-6 py-10 flex-1 max-w-6xl">
+      <div class="flex flex-col lg:flex-row gap-10">
+        <!-- Ảnh slideshow (demo ảnh tĩnh) -->
+        <div class="lg:w-1/2 bg-white rounded-lg shadow p-4">
+          <img
+            src="/Fe/image/s2.jpg"
+            alt="Ảnh tài khoản"
+            class="rounded-md w-full object-cover"
+          />
+          <!-- Nếu cần slideshow, có thể tích hợp JS carousel -->
+        </div>
+
+        <!-- Thông tin chi tiết -->
+        <div
+          class="lg:w-1/2 bg-white rounded-lg shadow p-6 flex flex-col justify-between"
+        >
+          <div>
+            <h1 class="text-3xl font-bold text-indigo-700 mb-4">
+              Acc Liên Minh Huyền Thoại - Rank Challenger
+            </h1>
+
+            <ul class="text-gray-700 space-y-2 mb-6">
+              <li><strong>Level:</strong> 200</li>
+              <li><strong>Số lượng skin:</strong> 150+</li>
+              <li><strong>Rank:</strong> Challenger</li>
+              <li><strong>Số tướng sở hữu:</strong> 130</li>
+              <li><strong>Phím tắt:</strong> Có, dễ dàng sử dụng</li>
+            </ul>
+
+            <p class="text-gray-600 mb-6">
+              Tài khoản hiếm với rank cao nhất, nhiều skin đặc biệt và tướng
+              mạnh. Phù hợp cho game thủ đẳng cấp, muốn thăng hạng nhanh.
+            </p>
+          </div>
+
+          <div>
+            <p class="text-2xl text-red-600 font-bold mb-4">1.200.000₫</p>
+
+            <div class="flex space-x-4">
+              <button
+                class="flex-1 bg-indigo-600 text-white py-3 rounded hover:bg-indigo-700 transition-colors font-semibold"
+              >
+                Mua ngay
+              </button>
+              <button
+                class="flex-1 border border-indigo-600 text-indigo-600 py-3 rounded hover:bg-indigo-50 transition-colors font-semibold"
+              >
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mô tả chi tiết -->
+      <section class="bg-white rounded-lg shadow p-6 mt-10">
+        <h2 class="text-2xl font-semibold mb-4 text-gray-800">
+          Mô tả chi tiết tài khoản
+        </h2>
+        <p class="text-gray-700 leading-relaxed">
+          Tài khoản Liên Minh Huyền Thoại này sở hữu đầy đủ các vị tướng mạnh
+          nhất hiện tại, với hàng trăm skin đẹp mắt, phù hợp cho các game thủ
+          đam mê leo rank và chơi các giải đấu chuyên nghiệp. Tài khoản được bảo
+          hành trong 7 ngày, hỗ trợ đổi trả trong trường hợp phát sinh lỗi kỹ
+          thuật.
+        </p>
+      </section>
+
+      <!-- Đánh giá khách hàng (demo đơn giản) -->
+ <section class="bg-white rounded-lg shadow p-6 mt-10 max-w-3xl mx-auto">
+  <h2 class="text-2xl font-semibold mb-6 text-gray-800">Đánh giá khách hàng</h2>
+
+  <!-- Các đánh giá hiện có -->
+  <div class="space-y-4 mb-8" id="reviews-list">
+    <div class="border border-gray-300 rounded p-4">
+      <p class="text-gray-700 italic">"Tài khoản chất lượng, mua rất nhanh và hỗ trợ tốt."</p>
+      <p class="mt-2 font-semibold text-indigo-600">- Nguyễn Văn A</p>
+    </div>
+  </div>
+
+  <!-- Form nhập đánh giá -->
+  <form id="review-form" class="space-y-4">
+ 
+
+    <div>
+      <label for="review-text" class="block text-gray-700 font-medium mb-1">Viết đánh giá của bạn:</label>
+      <textarea id="review-text" rows="4" required
+        class="w-full rounded border border-gray-300 p-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        placeholder="Chia sẻ trải nghiệm của bạn..."></textarea>
+    </div>
+
+    <button type="submit"
+      class="bg-indigo-600 text-white px-6 py-2 rounded hover:bg-indigo-700 transition-colors font-semibold">
+      Gửi đánh giá
+    </button>
+
+    <p id="form-message" class="text-sm mt-2"></p>
+  </form>
+</section>
+
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 pt-10 pb-6">
+      <div class="container mx-auto px-6 max-w-6xl">
+        <div class="flex flex-col md:flex-row md:justify-between md:space-x-12">
+          <!-- Thông tin liên hệ -->
+          <div class="mb-8 md:mb-0 md:w-1/3">
+            <h3 class="text-white text-xl font-semibold mb-4">
+              Liên hệ SBAY Việt Nam
+            </h3>
+            <p>
+              🏢 Địa chỉ: Thôn Nghĩa Tây, Xã Đại Nghĩa, Huyện Đại Lộc, Tỉnh
+              Quảng Nam
+            </p>
+            <p>
+              📞 Hotline:
+              <a href="tel:0815340488" class="text-indigo-400 hover:underline"
+                >0399265172</a
+              >
+            </p>
+            <p>
+              ✉️ Email:
+              <a
+                href="mailto:support@sbay.vn"
+                class="text-indigo-400 hover:underline"
+                >phoongnguyenhoang@gmail.com</a
+              >
+            </p>
+            <p class="mt-4 text-sm text-gray-500">
+              Giờ làm việc: 8:00 - 23:00 (T2 - T7)
+            </p>
+          </div>
+
+          <!-- Liên kết nhanh -->
+          <div class="mb-8 md:mb-0 md:w-1/3">
+            <h3 class="text-white text-xl font-semibold mb-4">
+              Liên kết nhanh
+            </h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="hover:text-indigo-400">Chính sách đổi trả</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-indigo-400">Hướng dẫn mua hàng</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-indigo-400"
+                  >Câu hỏi thường gặp (FAQ)</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-indigo-400">Điều khoản sử dụng</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-indigo-400">Chính sách bảo mật</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Mạng xã hội -->
+          <div class="md:w-1/3">
+            <h3 class="text-white text-xl font-semibold mb-4">
+              Kết nối với chúng tôi
+            </h3>
+            <div class="flex space-x-4">
+              <a
+                href="https://facebook.com/sbay"
+                target="_blank"
+                class="hover:text-indigo-400"
+                aria-label="Facebook"
+              >
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M22 12a10 10 0 1 0-11.5 9.8v-6.9h-2.6v-2.9h2.6v-2.2c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.3.2 2.3.2v2.5h-1.2c-1.2 0-1.6.7-1.6 1.4v1.9h2.8l-.4 2.9h-2.4v6.9A10 10 0 0 0 22 12"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://zalo.me/sbay"
+                target="_blank"
+                class="hover:text-indigo-400"
+                aria-label="Zalo"
+              >
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C6.5 2 2 6.4 2 12c0 3.5 1.9 6.6 4.7 8.3-.1-.5-.3-1.3-.1-1.8.2-.6 1.3-4 1.3-4s-.3-.7-.3-1.7c0-1.6.9-2.8 2-2.8.9 0 1.3.7 1.3 1.5 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.8 1.6 1.8 2 0 3.5-2.1 3.5-5 0-2.6-1.9-4.4-4.7-4.4-3.2 0-5.2 2.4-5.2 4.9 0 1 .4 1.9 1 2.5.1.1.1.3.1.4 0 .1-.1.4-.2.5-.1.1-.5.1-.8 0-2.8-1.3-4.2-5-4.2-8.1C4.7 6 8.2 2 12 2z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://youtube.com/sbay"
+                target="_blank"
+                class="hover:text-indigo-400"
+                aria-label="YouTube"
+              >
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M23.5 6.2a2.8 2.8 0 0 0-2-2c-1.7-.5-8.5-.5-8.5-.5s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2A29.7 29.7 0 0 0 2 12a29.7 29.7 0 0 0 .5 5.8 2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2A29.7 29.7 0 0 0 24 12a29.7 29.7 0 0 0-.5-5.8zM10 16.5v-9l6 4.5-6 4.5z"
+                  />
+                </svg>
+              </a>
+              <!-- Thêm icon mạng xã hội khác nếu cần -->
+            </div>
+            <p class="mt-4 text-sm text-gray-500">
+              Theo dõi SBAY để cập nhật ưu đãi & tin tức mới nhất.
+            </p>
+          </div>
+        </div>
+
+        <hr class="my-6 border-gray-700" />
+
+        <div class="text-center text-gray-500 text-sm">
+          © 2025 ACC Việt Nam. Bảo lưu mọi quyền.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
